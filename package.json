@@ -70,7 +70,7 @@
     "@emotion/server": "^11.0.0",
     "@rolldown/plugin-babel": "^0.3.2",
     "@rollup/plugin-yaml": "^5.0.1",
-    "@testing-library/jest-dom": "^7.0.1",
+    "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/react": "^16.3.3",
     "@testing-library/user-event": "^14.6.13",
     "@types/json-schema": "^7.0.15",
